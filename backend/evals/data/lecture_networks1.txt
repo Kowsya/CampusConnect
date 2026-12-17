@@ -1,0 +1,10 @@
+A computer network connects devices so they can exchange data with each other.
+The OSI model divides network communication into seven layers, from physical to application.
+TCP provides reliable, ordered delivery of data between two connected devices.
+UDP is faster than TCP because it does not guarantee delivery or ordering of packets.
+An IP address uniquely identifies a device on a network so data can be routed to it.
+DNS translates human-readable domain names into IP addresses that computers can use.
+A firewall filters incoming and outgoing traffic based on configured security rules.
+Latency is the time delay before data begins to transfer after a request is made.
+Bandwidth measures the maximum rate of data transfer across a network connection.
+Network congestion occurs when demand for bandwidth exceeds the available capacity.

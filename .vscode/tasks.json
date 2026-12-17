@@ -1,0 +1,10 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    { "label": "Frontend: dev", "type": "shell", "command": "npm run dev", "options": { "cwd": "${workspaceFolder}/frontend" }, "isBackground": true, "problemMatcher": [] },
+    { "label": "Backend: tests", "type": "shell", "command": ".venv/bin/python -m pytest -q", "options": { "cwd": "${workspaceFolder}/backend" }, "problemMatcher": [] },
+    { "label": "Backend: evals", "type": "shell", "command": ".venv/bin/python -m evals.run_evals", "options": { "cwd": "${workspaceFolder}/backend" }, "problemMatcher": [] },
+    { "label": "Backend: evals with judge", "type": "shell", "command": ".venv/bin/python -m evals.run_evals --judge", "options": { "cwd": "${workspaceFolder}/backend" }, "problemMatcher": [] },
+    { "label": "Backend: validate judge (human vs AI)", "type": "shell", "command": ".venv/bin/python -m evals.validate_judge", "options": { "cwd": "${workspaceFolder}/backend" }, "problemMatcher": [] }
+  ]
+}

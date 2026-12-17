@@ -1,0 +1,28 @@
+# Render Blueprint - backend only (frontend goes to a free Hugging Face Static Space)
+services:
+  - type: web
+    name: campusconnect-api
+    runtime: docker
+    dockerfilePath: ./backend/Dockerfile
+    dockerContext: ./backend
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: ENV
+        value: production
+      - key: JWT_SECRET
+        generateValue: true
+      - key: DATABASE_URL        # paste your Neon connection string in the Render dashboard
+        sync: false
+      - key: CORS_ORIGINS        # e.g. https://<hf-username>-campusconnect.hf.space
+        sync: false
+      - key: ADMIN_EMAIL
+        sync: false
+      - key: ADMIN_PASSWORD
+        sync: false
+      - key: LLM_API_KEY         # optional
+        sync: false
+      - key: LLM_MODEL           # optional
+        sync: false
+      - key: LLM_BASE_URL
+        value: https://router.huggingface.co/v1

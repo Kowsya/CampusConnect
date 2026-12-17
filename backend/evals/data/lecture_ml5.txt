@@ -1,0 +1,10 @@
+Decision trees are supervised learning algorithms used for classification and regression.
+A decision tree splits the data into smaller groups by asking questions about the features.
+Entropy measures the impurity of a set of examples. A pure node has zero entropy.
+Information gain is the reduction in entropy after a split and helps select the best split.
+Gini index is an alternative impurity measure used by the CART algorithm.
+Overfitting happens when the decision tree becomes too deep and memorises the training data.
+Pruning removes branches that add little predictive power and controls overfitting.
+A random forest combines many decision trees to improve accuracy and reduce overfitting.
+Decision trees are easy to interpret because each prediction follows a readable path of rules.
+Categorical and numerical features can both be handled by decision trees.
